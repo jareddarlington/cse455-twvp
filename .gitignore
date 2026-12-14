@@ -1,0 +1,9 @@
+# symlinks to scratch: no trailing slash, so the links themselves are ignored
+data
+weights
+outputs
+logs
+__pycache__
+*.pyc
+.pytest_cache
+.claude

@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "transformer_layer_cls_to_wrap": ["Qwen3_5DecoderLayer", "Qwen3_5VisionBlock"],
+  "activation_checkpointing": true,
+  "reshard_after_forward": true,
+  "state_dict_type": "FULL_STATE_DICT"
+}

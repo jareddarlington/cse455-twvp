@@ -1,0 +1,62 @@
+{
+ "train": {
+  "n": 11594,
+  "candidates": 15411,
+  "outcomes": {
+   "blind_more": 3556,
+   "kept": 11594,
+   "banned:given": 20,
+   "answers_early": 68,
+   "steps": 72,
+   "banned:label": 20,
+   "banned:provided": 63,
+   "banned:highlight": 1,
+   "numbers": 3,
+   "banned:colored box": 4,
+   "banned:outlin": 3,
+   "banned:green box": 2,
+   "banned:red box": 4,
+   "banned:marked": 1
+  },
+  "tasks": {
+   "ground": 3726,
+   "height": 2992,
+   "depth": 3070,
+   "distance": 1182,
+   "closer": 624
+  },
+  "images": 2674
+ },
+ "dev": {
+  "n": 488,
+  "candidates": 600,
+  "outcomes": {
+   "kept": 488,
+   "blind_more": 112
+  },
+  "tasks": {
+   "ground": 228,
+   "depth": 117,
+   "distance": 31,
+   "height": 99,
+   "closer": 13
+  },
+  "images": 488
+ },
+ "test": {
+  "n": 1000,
+  "candidates": 1400,
+  "outcomes": {
+   "kept": 1090,
+   "blind_more": 310
+  },
+  "tasks": {
+   "ground": 425,
+   "height": 250,
+   "depth": 222,
+   "distance": 64,
+   "closer": 39
+  },
+  "images": 1000
+ }
+}
